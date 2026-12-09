@@ -1,5 +1,5 @@
 ---
-title: "Pre-Auth RCE On A D-Link Router (CVE Pending)"
+title: "Pre-Auth RCE On A D-Link Router CVE-2026-149030"
 date: 2026-11-08
 draft: false
 tags: ["d-link", "ida", "exploitation", "vulnerability research", "buffer-overflow", "mips"]
@@ -13,7 +13,7 @@ ShowToc: true
 
 | | |
 |---|---|
-| **CVE** | CVE Pending |
+| **CVE** | CVE-2026-149030 |
 | **Product** | D-Link DSL-224RTL |
 | **Component** | `/sbin/tr069` (TR-069/CWMP handler) |
 | **Class** | CWE-121, CWE-787 (Stack-based Buffer Overflow) |
@@ -281,4 +281,4 @@ shell.interactive()
 - **2026-11-03** — D-Link confirmed EOL, no patch planned (SAP10519)
 - **2026-11-04** — VulnCheck notified
 - **2026-11-17** — VulnCheck confirmed valid finding, CVE pending
-- **2026-11-?**  — Public disclosure
+- **2026-12-09**  — Public disclosure
