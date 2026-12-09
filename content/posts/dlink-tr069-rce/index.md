@@ -1,5 +1,5 @@
 ---
-title: "Pre-Auth RCE On A D-Link Router CVE-2026-149030"
+title: "CVE-2026-149030: Pre-Auth Stack Buffer Overflow in D-Link TR-069"
 date: 2026-11-08
 draft: false
 tags: ["d-link", "ida", "exploitation", "vulnerability research", "buffer-overflow", "mips"]
